@@ -5,3 +5,4 @@ reports/*
 .claude
 CLAUDE.md
 .env
+.DS_Store
