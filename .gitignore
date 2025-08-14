@@ -1,0 +1,7 @@
+dist/
+node_modules/
+/generated/prisma
+reports/*
+.claude
+CLAUDE.md
+.env

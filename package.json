@@ -1,0 +1,32 @@
+{
+  "name": "funny",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsc && node dist/index.js",
+    "dev": "tsx watch index.ts",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.11.0",
+  "dependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "chrome-launcher": "^1.2.0",
+    "dotenv": "^17.2.1",
+    "fs": "0.0.1-security",
+    "fs-extra": "^11.3.0",
+    "lighthouse": "^12.8.0",
+    "p-limit": "^6.2.0",
+    "puppeteer": "^24.15.0",
+    "tsx": "^4.20.3",
+    "zod": "^4.0.8"
+  },
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "@types/puppeteer": "^7.0.4",
+    "typescript": "^5.8.3"
+  }
+}
