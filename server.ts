@@ -1,4 +1,4 @@
-import express from 'express';
+import express, { Request, Response } from 'express';
 import { Browser } from 'puppeteer';
 import * as fs from 'fs-extra';
 import * as path from 'path';
@@ -210,7 +210,7 @@ async function processAnalysis(analysisId: string, urls: string[], hostname: str
 }
 
 // API Routes
-app.post('/api/analyze', async (req, res) => {
+app.post('/api/analyze', async (req: Request, res: Response) => {
   try {
     const { sitemapUrl } = req.body;
     
@@ -254,7 +254,7 @@ app.post('/api/analyze', async (req, res) => {
   }
 });
 
-app.get('/api/analysis/:id', (req, res) => {
+app.get('/api/analysis/:id', (req: Request, res: Response) => {
   const analysis = activeAnalyses.get(req.params.id);
   
   if (!analysis) {
@@ -264,7 +264,7 @@ app.get('/api/analysis/:id', (req, res) => {
   res.json(analysis);
 });
 
-app.get('/api/analyses', (req, res) => {
+app.get('/api/analyses', (req: Request, res: Response) => {
   const analyses = Array.from(activeAnalyses.values()).map(analysis => ({
     id: analysis.id,
     status: analysis.status,
@@ -279,7 +279,7 @@ app.get('/api/analyses', (req, res) => {
   res.json(analyses);
 });
 
-app.delete('/api/analysis/:id', (req, res) => {
+app.delete('/api/analysis/:id', (req: Request, res: Response) => {
   const deleted = activeAnalyses.delete(req.params.id);
   
   if (!deleted) {
