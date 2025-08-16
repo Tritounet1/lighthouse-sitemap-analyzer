@@ -52,13 +52,6 @@ reports/
 - Desktop and mobile reports are generated separately
 - `recap.json` contains a summary of all scores
 
-## TODO
-
-- **Add concurrency**: Implement multiple browser instances on different ports to enable parallel Lighthouse analysis without conflicts
-- **Error handling**: Better retry mechanisms for failed analyses
-- **Progress indicator**: Show current progress during analysis (create a REST API to track scraping progress)
-- **More analytics**: Currently only uses Google Lighthouse but could include additional details (404 pages, broken links, etc.)
-
 ## Requirements
 
 - Node.js 18+

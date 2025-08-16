@@ -6,6 +6,7 @@
   "scripts": {
     "start": "tsc && node dist/index.js",
     "dev": "tsx watch index.ts",
+    "server": "tsx watch server.ts",
     "build": "tsc"
   },
   "keywords": [],
@@ -13,9 +14,11 @@
   "license": "ISC",
   "packageManager": "pnpm@10.11.0",
   "dependencies": {
+    "@types/express": "^5.0.3",
     "@types/fs-extra": "^11.0.4",
     "chrome-launcher": "^1.2.0",
     "dotenv": "^17.2.1",
+    "express": "^5.1.0",
     "fs": "0.0.1-security",
     "fs-extra": "^11.3.0",
     "lighthouse": "^12.8.0",
